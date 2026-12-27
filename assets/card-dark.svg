@@ -139,7 +139,7 @@
 <circle r="14" cx="2" fill="#0d1117" stroke="#ffa657" stroke-width="3"/><circle cx="2" r="5" fill="#a5d6ff"/></g>
 <text x="99.2" y="447" text-anchor="middle" font-size="17" font-weight="700" class="k">DRONES</text>
 <text x="249.8" y="447" text-anchor="middle" font-size="17" font-weight="700" class="k">VLSI</text>
-<text x="400.2" y="447" text-anchor="middle" font-size="17" font-weight="700" class="k">BIONICS</text>
+<text x="400.2" y="447" text-anchor="middle" font-size="17" font-weight="700" class="k">EXOSKELETONS</text>
 <text x="174.5" y="356" text-anchor="middle" font-size="22" class="h">+</text>
 <text x="325.0" y="356" text-anchor="middle" font-size="22" class="h">+</text>
 <text class="g" x="24.0" y="503" textLength="9.4">$</text>
