@@ -9,9 +9,5 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/shrimp-dark.svg"><img src="assets/shrimp-light.svg" width="100%" alt="A pixel shrimp swimming past"></picture>
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/shivam-mukherjee-115571234/"><b>LinkedIn</b></a> · <a href="mailto:shivam.mukherjee.arc@gmail.com"><b>Email</b></a>
 </p>
