@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg"><img src="assets/card-light.svg" width="100%" alt="Terminal card with an ASCII portrait of Shivam Mukherjee, an electronics student at VIT Chennai working on bionics, exoskeletons and robotics"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg"><img src="assets/card-light.svg" width="100%" alt="Terminal card for Shivam Mukherjee, an electronics student at VIT Chennai working on VLSI, drones and exoskeletons, with skills and contact details"></picture>
 </p>
 
 <p align="center">
@@ -13,5 +13,5 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shivam-mukherjee-115571234/"><b>LinkedIn</b></a> · <a href="mailto:frost.3629@gmail.com"><b>Email</b></a>
+  <a href="https://www.linkedin.com/in/shivam-mukherjee-115571234/"><b>LinkedIn</b></a> · <a href="mailto:shivam.mukherjee.arc@gmail.com"><b>Email</b></a>
 </p>
