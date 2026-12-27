@@ -1,9 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="985" height="560" viewBox="0 0 985 560" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" role="img" aria-label="Terminal card for Shivam Mukherjee: electronics student at VIT Chennai working on bionics, exoskeletons and robotics">
 <style>text{white-space:pre;font-variant-ligatures:none}.k{fill:#ffa657}.v{fill:#a5d6ff}.d{fill:#484f58}.f{fill:#c9d1d9}.g{fill:#3fb950}.h{fill:#ff7b72;font-weight:700}
 .cur{animation:b 1.1s steps(1) infinite}@keyframes b{50%{opacity:0}}
-.r{opacity:0;animation:i .25s ease-out forwards}@keyframes i{to{opacity:1}}
 .scan{animation:s 7s linear infinite}@keyframes s{from{transform:translateY(-60px)}to{transform:translateY(560px)}}
-@media (prefers-reduced-motion:reduce){.r{opacity:1;animation:none}.cur,.scan{animation:none}}</style>
+@media (prefers-reduced-motion:reduce){.cur,.scan{animation:none}}</style>
 <defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffa657" stop-opacity="0"/><stop offset="1" stop-color="#ffa657" stop-opacity=".16"/></linearGradient><clipPath id="c"><rect x="1" y="36" width="400" height="523" rx="10"/></clipPath></defs>
 <rect x=".5" y=".5" width="984" height="559" rx="12" fill="#0d1117" stroke="#30363d"/>
 <path d="M.5 35.5V12.5a12 12 0 0 1 12-12H972.5a12 12 0 0 1 12 12V35.5Z" fill="#161b22" stroke="#30363d"/>
@@ -890,123 +889,123 @@
 <text x="347.7" y="544.3" textLength="44.3" fill="#5b4636">``-:::::::</text>
 </g><g clip-path="url(#c)"><rect class="scan" x="1" y="36" width="400" height="60" fill="url(#s)"/></g>
 <g font-size="15.5">
-<g class="r" style="animation-delay:0.15s">
+<g>
 <text class="h" x="425.0" y="64.0" textLength="153.1">shivam@mukherjee</text>
 <path d="M587.7 59.0H961" stroke="#484f58"/>
 </g>
-<g class="r" style="animation-delay:0.22s">
+<g>
 <text class="k" x="425.0" y="84.7" textLength="19.1">OS</text>
 <text class="f" x="444.1" y="84.7" textLength="9.6">:</text>
 <text class="d" x="463.3" y="84.7" textLength="325.4">..................................</text>
 <text class="v" x="798.3" y="84.7" textLength="162.7">Caffeine 24.7 LTS</text>
 </g>
-<g class="r" style="animation-delay:0.29s">
+<g>
 <text class="k" x="425.0" y="105.4" textLength="38.3">Host</text>
 <text class="f" x="463.3" y="105.4" textLength="9.6">:</text>
 <text class="d" x="482.4" y="105.4" textLength="239.3">.........................</text>
 <text class="v" x="731.3" y="105.4" textLength="229.7">VIT Chennai, Electronics</text>
 </g>
-<g class="r" style="animation-delay:0.36s">
+<g>
 <text class="k" x="425.0" y="126.1" textLength="57.4">Kernel</text>
 <text class="f" x="482.4" y="126.1" textLength="9.6">:</text>
 <text class="d" x="501.6" y="126.1" textLength="172.3">..................</text>
 <text class="v" x="683.4" y="126.1" textLength="277.6">bionics-exoskeletons-robotics</text>
 </g>
-<g class="r" style="animation-delay:0.43s">
+<g>
 <text class="k" x="425.0" y="146.8" textLength="57.4">Uptime</text>
 <text class="f" x="482.4" y="146.8" textLength="9.6">:</text>
 <text class="d" x="501.6" y="146.8" textLength="191.4">....................</text>
 <text class="v" x="702.6" y="146.8" textLength="258.4">one more coffee, then sleep</text>
 </g>
-<g class="r" style="animation-delay:0.50s">
+<g>
 <text class="k" x="425.0" y="167.5" textLength="134.0">Machine.Spirit</text>
 <text class="f" x="559.0" y="167.5" textLength="9.6">:</text>
 <text class="d" x="578.1" y="167.5" textLength="201.0">.....................</text>
 <text class="v" x="788.7" y="167.5" textLength="172.3">appeased (for now)</text>
 </g>
-<g class="r" style="animation-delay:0.57s">
+<g>
 </g>
-<g class="r" style="animation-delay:0.64s">
+<g>
 <text class="k" x="425.0" y="208.9" textLength="134.0">Languages.Code</text>
 <text class="f" x="559.0" y="208.9" textLength="9.6">:</text>
 <text class="d" x="578.1" y="208.9" textLength="76.6">........</text>
 <text class="v" x="664.3" y="208.9" textLength="296.7">Python, C++, JavaScript, MATLAB</text>
 </g>
-<g class="r" style="animation-delay:0.71s">
+<g>
 <text class="k" x="425.0" y="229.6" textLength="172.3">Languages.Hardware</text>
 <text class="f" x="597.3" y="229.6" textLength="9.6">:</text>
 <text class="d" x="616.4" y="229.6" textLength="134.0">..............</text>
 <text class="v" x="760.0" y="229.6" textLength="201.0">Arduino, ESP32, KiCad</text>
 </g>
-<g class="r" style="animation-delay:0.78s">
+<g>
 <text class="k" x="425.0" y="250.3" textLength="114.9">Languages.3D</text>
 <text class="f" x="539.9" y="250.3" textLength="9.6">:</text>
 <text class="d" x="559.0" y="250.3" textLength="248.9">..........................</text>
 <text class="v" x="817.4" y="250.3" textLength="143.6">Fusion, Blender</text>
 </g>
-<g class="r" style="animation-delay:0.85s">
+<g>
 <text class="k" x="425.0" y="271.0" textLength="153.1">Languages.Fluent</text>
 <text class="f" x="578.1" y="271.0" textLength="9.6">:</text>
 <text class="d" x="597.3" y="271.0" textLength="143.6">...............</text>
 <text class="v" x="750.4" y="271.0" textLength="210.6">talking to breadboards</text>
 </g>
-<g class="r" style="animation-delay:0.92s">
+<g>
 </g>
-<g class="r" style="animation-delay:0.99s">
+<g>
 <text class="h" x="425.0" y="312.3" textLength="57.4">Quests</text>
 <path d="M492.0 307.3H961" stroke="#484f58"/>
 </g>
-<g class="r" style="animation-delay:1.06s">
+<g>
 <text class="k" x="425.0" y="333.0" textLength="38.3">Main</text>
 <text class="f" x="463.3" y="333.0" textLength="9.6">:</text>
 <text class="d" x="482.4" y="333.0" textLength="162.7">.................</text>
 <text class="v" x="654.7" y="333.0" textLength="306.3">CASTLE, half-size knee exo motor</text>
 </g>
-<g class="r" style="animation-delay:1.13s">
+<g>
 <text class="k" x="425.0" y="353.7" textLength="38.3">Side</text>
 <text class="f" x="463.3" y="353.7" textLength="9.6">:</text>
 <text class="d" x="482.4" y="353.7" textLength="134.0">..............</text>
 <text class="v" x="626.0" y="353.7" textLength="335.0">IX-Hermit, robot learning to listen</text>
 </g>
-<g class="r" style="animation-delay:1.20s">
+<g>
 <text class="k" x="425.0" y="374.4" textLength="38.3">Side</text>
 <text class="f" x="463.3" y="374.4" textLength="9.6">:</text>
 <text class="d" x="482.4" y="374.4" textLength="229.7">........................</text>
 <text class="v" x="721.7" y="374.4" textLength="239.3">Elbow, reading arm intent</text>
 </g>
-<g class="r" style="animation-delay:1.27s">
+<g>
 <text class="k" x="425.0" y="395.1" textLength="95.7">Boss.Fight</text>
 <text class="f" x="520.7" y="395.1" textLength="9.6">:</text>
 <text class="d" x="539.9" y="395.1" textLength="248.9">..........................</text>
 <text class="v" x="798.3" y="395.1" textLength="162.7">loose jumper wire</text>
 </g>
-<g class="r" style="animation-delay:1.34s">
+<g>
 </g>
-<g class="r" style="animation-delay:1.41s">
+<g>
 <text class="h" x="425.0" y="436.5" textLength="57.4">Summon</text>
 <path d="M492.0 431.5H961" stroke="#484f58"/>
 </g>
-<g class="r" style="animation-delay:1.48s">
+<g>
 <text class="k" x="425.0" y="457.2" textLength="76.6">LinkedIn</text>
 <text class="f" x="501.6" y="457.2" textLength="9.6">:</text>
 <text class="d" x="520.7" y="457.2" textLength="181.9">...................</text>
 <text class="v" x="712.1" y="457.2" textLength="248.9">shivam-mukherjee-115571234</text>
 </g>
-<g class="r" style="animation-delay:1.55s">
+<g>
 <text class="k" x="425.0" y="477.9" textLength="47.9">Email</text>
 <text class="f" x="472.9" y="477.9" textLength="9.6">:</text>
 <text class="d" x="492.0" y="477.9" textLength="268.0">............................</text>
 <text class="v" x="769.6" y="477.9" textLength="191.4">frost.3629@gmail.com</text>
 </g>
-<g class="r" style="animation-delay:1.62s">
+<g>
 <text class="k" x="425.0" y="498.6" textLength="76.6">Fun.Fact</text>
 <text class="f" x="501.6" y="498.6" textLength="9.6">:</text>
 <text class="d" x="520.7" y="498.6" textLength="325.4">..................................</text>
 <text class="v" x="855.7" y="498.6" textLength="105.3">S H R I M P</text>
 </g>
-<g class="r" style="animation-delay:1.69s">
+<g>
 </g>
-<g class="r" style="animation-delay:1.76s">
+<g>
 <text class="g" x="425.0" y="540.0" textLength="9.6">$</text>
 <text class="f" x="444.1" y="540.0" textLength="210.6">praise --the omnissiah</text>
 <rect class="cur" x="664.3" y="527.0" width="9" height="17" fill="#c9d1d9"/>
