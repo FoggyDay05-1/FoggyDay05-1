@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/FoggyDay05-1/CASTLE_exo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/castle-dark.svg"><img src="assets/castle-light.svg" width="32%" alt="CASTLE: springs and clutches for a half-size knee exoskeleton motor"></picture></a>
   <a href="https://github.com/FoggyDay05-1/ArcanaMechanicus_IX_Hermit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hermit-dark.svg"><img src="assets/hermit-light.svg" width="32%" alt="IX-Hermit: a pocket walking robot built for on-device voice"></picture></a>
-  <a href="https://github.com/FoggyDay05-1/Cerberus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cerberus-dark.svg"><img src="assets/cerberus-light.svg" width="32%" alt="Cerberus: three drones with no leader that keep one vehicle in view"></picture></a>
+  <a href="https://github.com/FoggyDay05-1/Cerberus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cerberus-dark.svg"><img src="assets/cerberus-light.svg" width="32%" alt="Cerberus: three drones, no leader, ISR and flanking"></picture></a>
 </p>
 
 <p align="center">
