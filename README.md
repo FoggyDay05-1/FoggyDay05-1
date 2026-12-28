@@ -1,11 +1,11 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg"><img src="assets/card-light.svg" width="100%" alt="Terminal card for Shivam Mukherjee, an electronics student at VIT Chennai working on VLSI, drones and exoskeletons, with skills and contact details"></picture>
+  <img src="assets/card.svg" width="100%" alt="Terminal card for Shivam Mukherjee, an electronics student at VIT Chennai working on VLSI, drones and exoskeletons, with skills and contact details">
 </p>
 
 <p align="center">
-  <a href="https://github.com/FoggyDay05-1/CASTLE_exo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/castle-dark.svg"><img src="assets/castle-light.svg" width="32%" alt="CASTLE: springs and clutches for a half-size knee exoskeleton motor"></picture></a>
-  <a href="https://github.com/FoggyDay05-1/ArcanaMechanicus_IX_Hermit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hermit-dark.svg"><img src="assets/hermit-light.svg" width="32%" alt="IX-Hermit: a pocket walking robot built for on-device voice"></picture></a>
-  <a href="https://github.com/FoggyDay05-1/Cerberus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cerberus-dark.svg"><img src="assets/cerberus-light.svg" width="32%" alt="Cerberus: three drones, no leader, ISR and flanking"></picture></a>
+  <a href="https://github.com/FoggyDay05-1/CASTLE_exo"><img src="assets/castle.svg" width="32%" alt="CASTLE: springs and clutches for a half-size knee exoskeleton motor"></a>
+  <a href="https://github.com/FoggyDay05-1/ArcanaMechanicus_IX_Hermit"><img src="assets/hermit.svg" width="32%" alt="IX-Hermit: a pocket walking robot built for on-device voice"></a>
+  <a href="https://github.com/FoggyDay05-1/Cerberus"><img src="assets/cerberus.svg" width="32%" alt="Cerberus: three drones, no leader, ISR and flanking"></a>
 </p>
 
 <p align="center">
