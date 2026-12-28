@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/card.svg" width="100%" alt="Terminal card for Shivam Mukherjee, an electronics student at VIT Chennai working on VLSI, drones and exoskeletons, with skills and contact details">
+  <img src="assets/card.svg" width="100%" alt="Terminal card: an electronics student at VIT Chennai working on VLSI, drones and exoskeletons, with skills and contact details">
 </p>
 
 <p align="center">
